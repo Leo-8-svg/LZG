@@ -36,14 +36,14 @@ int main(void){
             index_free(&index);
             index_ready = 0;
 
-            n = load_documents("data/demo_documents.txt", docs, MAX_DOCS);
+            n = load_documents("data/documents.txt", docs, MAX_DOCS);
             if (n < 0) {
                 n = 0;
             }
             collection.count = n;
 
             if (n == 0) {
-                printf("No documents loaded. Check data/demo_documents.txt.\n");
+                printf("No documents loaded. Check data/documents.txt.\n");
             } else {
                 printf("Loaded documents: %d. Build or load an index next.\n", n);
             }
