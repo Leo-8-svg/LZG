@@ -1,0 +1,14 @@
+common	space
+common	god
+common	windows
+rare	pangborn
+rare	theocracy
+rare	konfessionslosesn
+single	shuttle
+multi	space shuttle
+multi	space nasa
+multi	car dealer
+multi	gun firearm
+no-match	quantumbanana
+punct	space-shuttle!
+repeated	space space
