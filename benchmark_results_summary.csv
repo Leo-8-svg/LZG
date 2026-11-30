@@ -1,0 +1,4 @@
+docs,tokens,terms,postings,build_ms,tf_indexed_ms,tf_linear_ms,tf_speedup,tfidf_indexed_ms,tfidf_linear_ms,tfidf_speedup,match
+100,20000,1000,17510,41,2,182,91.0,2,183,91.5,100/100
+500,100000,1000,87452,275,4,787,196.8,4,767,191.8,100/100
+1000,200000,1000,174903,753,10,1550,155.0,8,1521,190.1,100/100
