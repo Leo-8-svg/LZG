@@ -4,7 +4,7 @@
 #include <stdio.h>
 
 #define MAX_WORD 128
-#define MAX_DOCS 512
+#define MAX_DOCS 1024
 #define PATH_LEN 256
 
 typedef struct {
