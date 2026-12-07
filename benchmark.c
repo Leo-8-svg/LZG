@@ -1,4 +1,5 @@
 #include "index.h"
+#include "search.h"
 
 #include <ctype.h>
 #include <math.h>
