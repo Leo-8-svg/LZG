@@ -1,9 +1,7 @@
 # COMP1028 - Document Search and Information Retrieval System
 #
 # Only the files below belong to the final program.  test_index.c and
-# test_search.c are separate harnesses, and searchfinal.c / indexfinal.h are
-# earlier single-file versions of the index/search modules, so none of them may
-# be added to SRC here - doing so links duplicate symbols.
+# test_search.c are separate harnesses and must not be added to SRC here.
 
 CC      ?= gcc
 CFLAGS  ?= -std=c17 -Wall -Wextra -Wpedantic -O2 -I. -Iinclude
